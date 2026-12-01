@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nhóm 2 - 12 Sinh</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Be Vietnam Pro', sans-serif;
+    margin: 0;
+    background-color: #ffffff;
+    color: #333333;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #ff5fa1, #ff85c1);
+    color: #ffffff;
+    text-align: center;
+    padding: 80px 10px;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+    box-shadow: 0 4px 20px rgba(255, 95, 161, 0.25);
+}
+
+header h1 {
+    font-size: 42px;
+    margin: 0;
+    font-weight: 700;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 20px;
+    opacity: 0.95;
+}
+
+/* TIÊU ĐỀ MỤC */
+.section-title {
+    text-align: center;
+    font-size: 26px;
+    font-weight: 700;
+    color: #ff3385;
+    margin-top: 40px;
+    margin-bottom: 10px;
+}
+
+/* PROFILE SCROLL */
+.container-profile-scroll {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    padding: 30px 20px;
+    overflow-x: auto;
+}
+
+.container-profile-scroll::-webkit-scrollbar {
+    height: 10px;
+}
+
+.container-profile-scroll::-webkit-scrollbar-thumb {
+    background: #ffb3d9;
+    border-radius: 6px;
+}
+
+.card {
+    flex: 0 0 200px;
+    background: #ffffff;
+    border: 1px solid #ffe6f0;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(255, 102, 178, 0.15);
+    transition: 0.3s;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(255, 102, 178, 0.28);
+}
+
+.card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ff66b2;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin: 0 0 8px;
+    color: #222222;
+}
+
+.card p {
+    margin: 5px 0;
+    color: #666666;
+    font-size: 14px;
+}
+
+.profile-btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 18px;
+    background: #ff66b2;
+    color: white;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.profile-btn:hover {
+    background: #ff3385;
+    transform: translateY(-2px);
+}
+
+/* BÀI TẬP */
+.container-bai {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px 20px 40px;
+}
+
+/* THẺ NỔI BẬT CHO FILE GOOGLE DOCS */
+.card-highlight {
+    flex: 0 0 260px;
+    border: 2px solid #ff66b2;
+    background: #fff5f9;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 50px 15px 25px;
+    background: #fff0f6;
+    color: #ff3385;
+    font-weight: 600;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+}
+
+footer img {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Nhóm 2 – Lớp 12 Sinh</h1>
+    <p>Trang web tổng hợp các bài tập, bài thuyết trình và sản phẩm học tập của nhóm</p>
+</header>
+
+<h2 class="section-title">Thành Viên Nhóm 2</h2>
+
+<!-- PROFILE 5 THÀNH VIÊN -->
+<div class="container-profile-scroll">
+    <div class="card">
+        <img src="https://i.pinimg.com/170x/fc/d6/71/fcd6713a638ec6fd603c0f6971e0c662.jpg" alt="Thành viên 1">
+        <h3>Thành Viên 1</h3>
+        <p>Lớp: 12 Sinh</p>
+        <a class="profile-btn" href="thanhvien1.html">Xem trang cá nhân</a>
+    </div>
+
+    <div class="card">
+        <img src="https://i.pinimg.com/236x/24/ca/4b/24ca4bcc4f8c31a822f155cc71820ce3.jpg" alt="Thành viên 2">
+        <h3>Thành Viên 2</h3>
+        <p>Lớp: 12 Sinh</p>
+        <a class="profile-btn" href="thanhvien2.html">Xem trang cá nhân</a>
+    </div>
+
+    <div class="card">
+        <img src="https://avatarngau.sbs/wp-content/uploads/2025/06/avatar-sieu-nhan-cho-nam.jpg" alt="Thành viên 3">
+        <h3>Thành Viên 3</h3>
+        <p>Lớp: 12 Sinh</p>
+        <a class="profile-btn" href="thanhvien3.html">Xem trang cá nhân</a>
+    </div>
+
+    <div class="card">
+        <img src="https://thuthuatnhanh.com/wp-content/uploads/2022/06/Anh-sieu-nhan-mau-do.jpg" alt="Thành viên 4">
+        <h3>Thành Viên 4</h3>
+        <p>Lớp: 12 Sinh</p>
+        <a class="profile-btn" href="thanhvien4.html">Xem trang cá nhân</a>
+    </div>
+
+    <div class="card">
+        <img src="https://i.pinimg.com/564x/66/df/f9/66dff91fc53c5e9587f97a5ec8a44cb3.jpg" alt="Thành viên 5">
+        <h3>Thành Viên 5</h3>
+        <p>Lớp: 12 Sinh</p>
+        <a class="profile-btn" href="thanhvien5.html">Xem trang cá nhân</a>
+    </div>
+</div>
+
+<h2 class="section-title">Sản Phẩm & Bài Tập Nhóm</h2>
+
+<!-- BÀI TẬP -->
+<div class="container-bai">
+
+    <!-- FILE BÀI TẬP GOOGLE DOCS -->
+    <div class="card card-highlight">
+        <h3>File Bài Tập Nhóm</h3>
+        <p>Tài liệu Google Docs tổng hợp bài làm của nhóm</p>
+        <a class="profile-btn" 
+           href="https://docs.google.com/document/d/13O35MGU6IqrGz4NXY6Eh6jAsMe0Odo1oMeASDxeG2rc/edit?usp=drivesdk" 
+           target="_blank">
+           Mở File Bài Tập
+        </a>
+    </div>
+
+    <div class="card"><h3>Bài 8</h3><p>Nhấn nút để xem nội dung</p><a class="profile-btn" href="bai8.html">Xem Bài 8</a></div>
+    <div class="card"><h3>Bài 9</h3><p>Nhấn nút để xem nội dung</p><a class="profile-btn" href="bai9.html">Xem Bài 9</a></div>
+    <div class="card"><h3>Bài 10</h3><p>Nhấn nút để xem nội dung</p><a class="profile-btn" href="bai10.html">Xem Bài 10</a></div>
+    <div class="card"><h3>Bài 11</h3><p>Nhấn nút để xem nội dung</p><a class="profile-btn" href="bai11.html">Xem Bài 11</a></div>
+    <div class="card"><h3>Bài 12</h3><p>Nhấn nút để xem nội dung</p><a class="profile-btn" href="bai12.html">Xem Bài 12</a></div>
+    <div class="card"><h3>Bài 13</h3><p>Nhấn nút để xem nội dung</p><a class="profile-btn" href="bai13.html">Xem Bài 13</a></div>
+    <div class="card"><h3>Bài 14</h3><p>Nhấn nút để xem nội dung</p><a class="profile-btn" href="bai14.html">Xem Bài 14</a></div>
+    <div class="card"><h3>Bài 15</h3><p>Nhấn nút để xem nội dung</p><a class="profile-btn" href="bai15.html">Xem Bài 15</a></div>
+    <div class="card"><h3>Bài 16</h3><p>Nhấn nút để xem nội dung</p><a class="profile-btn" href="bai16.html">Xem Bài 16</a></div>
+    <div class="card"><h3>Bài 17</h3><p>Nhấn nút để xem nội dung</p><a class="profile-btn" href="bai17.html">Xem Bài 17</a></div>
+    <div class="card"><h3>Bài 18</h3><p>Nhấn nút để xem nội dung</p><a class="profile-btn" href="bai18.html">Xem Bài 18</a></div>
+
+    <!-- BÀI 19,20 -->
+    <div class="card">
+        <h3>Bài 19, 20</h3>
+        <p>Nhấn nút để xem nội dung</p>
+        <a class="profile-btn" 
+           href="https://www.canva.com/design/DAG-cAcW4lQ/Vwa43n5z4NAFi6eRuOPSlQ/edit" 
+           target="_blank">
+           Xem Bài 19, 20
+        </a>
+    </div>
+
+    <!-- BÀI 21 -->
+    <div class="card">
+        <h3>Bài 21</h3>
+        <p>Nhấn nút để xem nội dung</p>
+        <a class="profile-btn" 
+           href="https://www.canva.com/design/DAHAFL4cEgw/KdXnSo7ZB8M5eNCoLCWnUQ/edit" 
+           target="_blank">
+           Xem Bài 21
+        </a>
+    </div>
+
+</div>
+
+<footer>
+    <img src="https://www.anhnghethuatdulich.com/wp-content/uploads/2025/07/hinh-nen-powerpoint-cam-on-cute-mat-cuoi.jpg" alt="Cảm ơn">
+    <div>© 2025 Nhóm 2 - 12 Sinh</div>
+</footer>
+
+</body>
+</html>
